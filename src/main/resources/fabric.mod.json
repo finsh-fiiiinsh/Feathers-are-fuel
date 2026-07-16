@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "featherfuel",
+  "version": "${version}",
+
+  "name": "Feather Fuel",
+  "description": "Les plumes peuvent être utilisées comme carburant dans un four (même durée que le bambou : 300 ticks).",
+  "authors": [
+    "Vous"
+  ],
+  "contact": {},
+
+  "license": "MIT",
+
+  "environment": "*",
+
+  "entrypoints": {
+    "main": [
+      "com.featherfuel.FeatherFuelMod"
+    ]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "minecraft": "26.1.x"
+  }
+}
